@@ -6,8 +6,8 @@
 import { FormEvent, useState } from 'react';
 import { ArrowRight, BookOpen, Check, Landmark } from 'lucide-react';
 
-const HERO_IMAGE = '/src/assets/images/noida_school_campus_hero_1798697381461.jpg';
-const LIBRARY_IMAGE = '/src/assets/images/school_library_interior_1798697381502.jpg';
+import heroImage from './assets/images/noida_school_campus_hero_1798697381461.jpg';
+import libraryImage from './assets/images/school_library_interior_1798697381502.jpg';
 
 const ACADEMIC_STAGES = [
   {
@@ -37,7 +37,7 @@ const CAMPUS_FACTS = [
   { label: 'Location', value: 'Sector 50, Noida 201301' },
   { label: 'Grades', value: 'Pre-Nursery – Grade XII' },
   { label: 'Office Hours', value: 'Mon–Sat, 08:30 – 14:30' },
-  { label: 'Admissions', value: 'Session 2026–27 Open' },
+  { label: 'Admissions', value: 'Session 2027–2028 Open' },
 ];
 
 const ADMISSION_STEPS = [
@@ -199,7 +199,7 @@ export default function App() {
                 onClick={handleJumpToAdmissions}
                 className="inline-flex items-center gap-2 whitespace-nowrap shrink-0 rounded-sm bg-accent px-5 py-2.5 text-sm font-medium text-white transition-colors hover:bg-accent-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent min-h-[44px] cursor-pointer"
               >
-                <span>Admissions 2026–27</span>
+                <span>Admissions 2027–2028</span>
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </button>
 
@@ -216,7 +216,7 @@ export default function App() {
             <div className="aspect-[16/9] w-full overflow-hidden rounded-sm bg-surface border border-hairline">
               {!heroError ? (
                 <img
-                  src={HERO_IMAGE}
+                  src={heroImage}
                   alt="Architectural view of the Noida school campus exterior with sandstone facade and green lawn"
                   referrerPolicy="no-referrer"
                   onError={() => setHeroError(true)}
@@ -257,7 +257,7 @@ export default function App() {
               <div className="aspect-[4/3] w-full flex-1 overflow-hidden rounded-sm border border-hairline bg-surface">
                 {!libraryError ? (
                   <img
-                    src={LIBRARY_IMAGE}
+                    src={libraryImage}
                     alt="Sunlit school library reading hall with pale oak tables and floor-to-ceiling windows"
                     referrerPolicy="no-referrer"
                     onError={() => setLibraryError(true)}
@@ -310,12 +310,12 @@ export default function App() {
           <div className="mx-auto max-w-6xl px-6 py-20 md:px-10 md:py-24">
             <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:gap-16">
               <div className="lg:col-span-6">
-                <p className="text-xs font-medium text-muted">Admissions · 2026–27</p>
+                <p className="text-xs font-medium text-muted">Admissions · 2027–2028</p>
                 <h2 className="mt-3 font-serif text-3xl font-medium tracking-tight text-ink md:text-4xl [text-wrap:balance]">
                   A straightforward path to joining the campus.
                 </h2>
                 <p className="mt-5 max-w-md text-sm leading-relaxed text-muted">
-                  Applications are open for Pre-Nursery through Grade XI for the 2026–27 academic
+                  Applications are open for Pre-Nursery through Grade XI for the 2027–2028 academic
                   session. We welcome families for morning campus visits throughout the week.
                 </p>
 
@@ -482,7 +482,7 @@ export default function App() {
           </div>
 
           <div className="mt-14 flex flex-col gap-3 border-t border-hairline pt-6 text-xs text-muted sm:flex-row sm:items-center sm:justify-between">
-            <p className="tabular-nums">© 2026 GDG School, Noida.</p>
+            <p className="tabular-nums">© 2027 GDG School, Noida.</p>
             <p>Mon–Sat · 08:30 – 14:30</p>
           </div>
         </div>
