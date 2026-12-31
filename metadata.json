@@ -1,0 +1,6 @@
+{
+  "name": "GD Goenka Noida — Admissions Demo",
+  "description": "Minimalist demo webpage for a school in Noida showcasing an embedded live admissions assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
